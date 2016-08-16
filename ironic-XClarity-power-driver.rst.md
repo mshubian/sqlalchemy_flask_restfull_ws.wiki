@@ -10,12 +10,15 @@ SystemX Server via XClarity.
 
 Problem description
 ===================
-The Lenovo XClarity subsystem is a standard component of SystemX servers that
-simplifies initial server setup, server health monitoring, power and thermal
-optimization, and remote server administration. Our proposed Ironic Xclarity 
-Driver will expose these capabilities in OpenStack to manage HP Proliant servers.
+Lenovo XClarity is a new centralized systems management  
+solution that helps administrators deliver infrastructure faster.  
+This solution integrates easily into Lenovo System x M5 and  
+X6 rack servers and the Flex System, providing automated dis-
+covery, monitoring, firmware updates, configuration management, 
+and bare metal deployment of operating systems and hypervisors 
+across multiple systems
 
-This proposal covers support for power management interfaces using iLO.
+This proposal covers support for power management interfaces using XClarity.
 
 Proposed change
 ===============
