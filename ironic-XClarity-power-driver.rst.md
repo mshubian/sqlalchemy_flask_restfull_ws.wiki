@@ -26,18 +26,14 @@ Add a new XClarityPower() module that will conform to the base.PowerInterface.
 Using XClarity Authentication(XClarity_ip_address, username, password),
 specified in driver_info property of the server node to connect to target XClarity.
 
-Lenovo XClarity also contains more advanced power management features for monitoring.
-We are sure to taking more support for these advanced vendor
+Lenovo XClarity also contains more advanced power management features for monitoring
+and Opeartions.We are sure to taking more support for these advanced vendor
 specific features later on.
 
 Alternatives
 ------------
-IPMI standard specification can be used for the power management.  But adding
-a new power module allows the solution to be consistent with other future iLO
-drivers for deploy, management in using a single iLO interface to do the
-operations.
-
-There is no functional benefit as of now in choosing this module over IPMI.
+There is another Command-Line to talk to Xclarity to do Power management Opeartions,
+You can see as follows: [Xclarity-command-line]
 
 
 Data model impact
