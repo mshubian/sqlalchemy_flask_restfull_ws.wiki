@@ -5,15 +5,15 @@ XClarity Power Driver for Ironic
 
 https://blueprints.launchpad.net/ironic/+spec/ironic-ilo-power-driver
 
-This proposal adds the ability to manage power control for Lenovo servers
-via XClarity.
+This proposal adds the ability to manage power control for Lenovo 
+SystemX Server via XClarity.
 
 Problem description
 ===================
-The HP iLO subsystem is a standard component of HP ProLiant servers that
+The Lenovo XClarity subsystem is a standard component of SystemX servers that
 simplifies initial server setup, server health monitoring, power and thermal
-optimization, and remote server administration. Our proposed Ironic IloDriver
-will expose these capabilities in OpenStack to manage HP Proliant servers.
+optimization, and remote server administration. Our proposed Ironic Xclarity 
+Driver will expose these capabilities in OpenStack to manage HP Proliant servers.
 
 This proposal covers support for power management interfaces using iLO.
 
