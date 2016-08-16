@@ -10,11 +10,11 @@ SystemX Server via XClarity.
 
 Problem description
 ===================
-Lenovo XClarity is a new centralized systems management  
-solution that helps administrators deliver infrastructure faster.  
-This solution integrates easily into Lenovo System x M5 and  
-X6 rack servers and the Flex System, providing automated dis-
-covery, monitoring, firmware updates, configuration management, 
+Lenovo XClarity is a new centralized systems management solution 
+that helps administrators deliver infrastructure faster.
+This solution integrates easily into Lenovo System x M5 and
+X6 rack servers and the Flex System, providing automated dis-covery,
+monitoring, firmware updates, configuration management,
 and bare metal deployment of operating systems and hypervisors 
 across multiple systems
 
