@@ -54,10 +54,9 @@ None
 
 Security impact
 ---------------
-iLO admin credentials will be stored unencrypted in the Ironic DB.  This will
+Xclarity admin credentials will be stored unencrypted in the Ironic DB.This will
 also be visible with the driver_info of the node when a node-show is issued.
-But only the ironic admin user will have access to the Ironic DB and node
-details.
+
 
 Other end user impact
 ---------------------
