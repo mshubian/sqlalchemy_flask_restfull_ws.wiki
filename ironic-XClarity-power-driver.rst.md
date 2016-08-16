@@ -88,33 +88,30 @@ Implementation
 Assignee(s)
 -----------
 Primary assignee:
-  Ramakrishnan G (rameshg87)
+  Brian.Hu 
 
 Other contributors:
-  Anusha Ramineni (anusha_08)
+  None
 
 Work Items
 ----------
-Implement a new power module, IloPower, conforming to base.PowerInterface.
+* Add XClarityDriver conforming to base.PowerInterface
+* Implement XClarityPower module features
 
 Dependencies
 ============
-*  This feature is targeted for HP ProLiant servers with iLO4 and above.
-   This power module might work with older version of iLO (like iLO3), but this
-   will not be officially tested by the iLO driver team.
-*  Depends on proliantutils library.
+*  This feature is targeted for Lenovo Product Servers.
+*  Depends on xclarityutils library.
 
 Testing
 =======
-Unit tests will be added, mocking proliantutils library.
-
-Tempest tests will be considered later when more advanced module of IloDriver
-like deploy are available in the ironic tree.
+* Unit tests: Mocking Xclarity library.
+* 3rd-party CI: we would like to do it but do not have available hardware at this time.
 
 Documentation Impact
 ====================
 The required driver_info properties need be included in the documentation to
-instruct operators how to use iLO Driver with Ironic.
+instruct operators how to use XClarity Driver with Ironic.
 
 References
 ==========
