@@ -23,7 +23,7 @@ This proposal covers support for power management interfaces using XClarity.
 Proposed change
 ===============
 Add a new XClarityPower() module that will conform to the base.PowerInterface.
-Using XClarity Authentication(XClarity_ip_address, username, password),
+Using XClarity Authentication(xclarity_ip_address, xclarity_username, xclarity_password),
 specified in driver_info property of the server node to connect to target XClarity.
 
 Lenovo XClarity also contains more advanced power management features for monitoring
@@ -73,13 +73,10 @@ None
 Other deployer impact
 ---------------------
 The following driver_info fields are required:
-  * ``ilo_address`` - hostname or IP address of the iLO.
-  * ``ilo_username`` - the username for the iLO with administrator privileges.
-  * ``ilo_password`` - the password for ``ilo_username``
-  * ``ilo_client_timeout`` - the timeout for iLO operations. The default value
-    will be 60 seconds.
-  * ``ilo_client_port`` - the port to be used by iLO client for iLO operations.
-    The default value will be 443.
+  * ``xclarity_ip_address`` - IP address of the XClarity.
+  * ``xclarity_username`` - the username for the XClarity with administrator privileges.
+  * ``xclarity_password`` - the password for ``xclarity_username``
+  * ``xclarity_port`` - the port to be used by the XClarity.Default value is 443.
 
 
 Developer impact
