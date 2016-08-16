@@ -1,17 +1,12 @@
-..
- This work is licensed under a Creative Commons Attribution 3.0 Unported
- License.
-
- http://creativecommons.org/licenses/by/3.0/legalcode
 
 ===========================
-iLO Power Driver for Ironic
+XClarity Power Driver for Ironic
 ===========================
 
 https://blueprints.launchpad.net/ironic/+spec/ironic-ilo-power-driver
 
-This proposal adds the ability to manage power control for HP ProLiant servers
-via iLO using iLO client python library.
+This proposal adds the ability to manage power control for Lenovo servers
+via XClarity.
 
 Problem description
 ===================
