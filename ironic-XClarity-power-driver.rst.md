@@ -22,19 +22,13 @@ This proposal covers support for power management interfaces using XClarity.
 
 Proposed change
 ===============
-To add a new IloPower() module which will conform to base.PowerInterface.
-This module uses iLO credentials (ilo_address, ilo_username, ilo_password),
-specified in driver_info property of the node to connect to target iLO.
-It makes use of iLO client in proliantUtils library to talk to iLO.
+Add a new XClarityPower() module that will conform to the base.PowerInterface.
+Using XClarity Authentication(XClarity_ip_address, username, password),
+specified in driver_info property of the server node to connect to target XClarity.
 
-HP iLO also supports more advanced power management features for monitoring
-and power capping.  We would like to add support for these advanced vendor
+Lenovo XClarity also contains more advanced power management features for monitoring.
+We are sure to taking more support for these advanced vendor
 specific features later on.
-
-*NOTE*: Even though iLO uses SSL over port 443 for communication, ssh key based
-authentication is not supported for RIBCL communication. iLO username/password
-will need to be provided for talking to iLO.
-
 
 Alternatives
 ------------
