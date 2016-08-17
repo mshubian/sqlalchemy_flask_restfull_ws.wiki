@@ -3,7 +3,6 @@
 XClarity Power Driver for Ironic
 ===========================
 
-https://blueprints.launchpad.net/ironic/+spec/ironic-ilo-power-driver
 
 This proposal adds the ability to manage power control for Lenovo 
 SystemX Server via XClarity.
