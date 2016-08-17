@@ -114,10 +114,8 @@ instruct operators how to use XClarity Driver with Ironic.
 
 References
 ==========
-* [Xclarity Documention]:(
-http://pic.dhe.ibm.com/infocenter/flexsys/information/index.jsp?topic=%2Fcom.lenovo.lxca.doc%2Faug_product_page.html)
+* Xclarity Documention <http://pic.dhe.ibm.com/infocenter/flexsys/information/index.jsp?topic=%2Fcom.lenovo.lxca.doc%2Faug_product_page.html>
 
 
-* [XClarity Officical WebSite]:
-(http://shop.lenovo.com/us/en/systems/software/systems-management/xclarity/)
+* XClarity Officical WebSite <http://shop.lenovo.com/us/en/systems/software/systems-management/xclarity/>
 
