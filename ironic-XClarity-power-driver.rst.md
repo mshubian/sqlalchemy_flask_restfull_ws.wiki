@@ -115,13 +115,10 @@ instruct operators how to use XClarity Driver with Ironic.
 
 References
 ==========
-proliantutils library:
-https://github.com/hpproliant/proliantutils
-https://pypi.python.org/pypi/proliantutils
+Xclarity Documention:
+http://pic.dhe.ibm.com/infocenter/flexsys/information/index.jsp?topic=%2Fcom.lenovo.lxca.doc%2Faug_product_page.html
 
-HP iLO4 User Guide:
-http://h20628.www2.hp.com/km-ext/kmcsdirect/emr_na-c03334051-10.pdf
 
-HP Power Capping and HP Dynamic Power Capping
-http://bit.ly/1m8sbEi
+XClarity Officical WebSite:
+http://shop.lenovo.com/us/en/systems/software/systems-management/xclarity/
 
