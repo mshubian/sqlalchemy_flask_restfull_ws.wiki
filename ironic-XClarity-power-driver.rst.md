@@ -31,8 +31,7 @@ specific features later on.
 
 Alternatives
 ------------
-There is another Command-Line to talk to Xclarity to do Power management Opeartions,
-You can see as follows: [Xclarity-command-line]
+None
 
 
 Data model impact
